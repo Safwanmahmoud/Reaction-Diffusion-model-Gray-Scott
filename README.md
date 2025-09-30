@@ -117,9 +117,3 @@ Small changes in F and k can dramatically alter patterns. Painting V locally can
 - Pearson, J. E. (1993). Complex patterns in a simple system. Science, 261(5118), 189–192.
 - Witkin, A., & Kass, M. (1991). Reaction-diffusion textures. SIGGRAPH.
 - Tyson, J. J., & Keener, J. P. (1988). Singular perturbation theory of traveling waves in reaction-diffusion.
-- Good parameter compendium and interactive demos can be found online; search “Gray–Scott parameter space”.
-
----
-
-## License
-Specify a license (e.g., MIT) if publishing; otherwise GitHub will default to “All rights reserved”.
